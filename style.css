@@ -1,0 +1,27 @@
+h2{
+    color: rgb(92, 7, 172);
+}
+#getData, #getList{
+    background-color: rgb(207, 13, 207);
+    color: rgb(243, 233, 233);
+    padding: 15px 30px;
+    border: 1px solid rgb(207, 13, 207);
+    border-radius: 10px;
+    font-size: 18px;
+}
+
+input[type=text]{
+    padding: 12px;
+    border: 2px solid rgb(16, 13, 190);
+    border-radius: 12px;
+}
+
+#submitForm{
+    background-color: rgb(214, 31, 31);
+    color: white;
+    padding: 12px;
+    font-size: 18px;
+    border: 1px solid rgb(207, 31, 31);
+    border-radius: 13px;
+    
+}
